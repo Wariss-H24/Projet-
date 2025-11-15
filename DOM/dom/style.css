@@ -1,0 +1,193 @@
+/* :root{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+    color: black;
+    background-color: aliceblue;
+}
+
+
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+
+*{
+    margin: 0;
+}
+img,
+picture,
+video,
+svg{
+    max-width: 100%;
+    display: block;
+}
+
+input,
+button,
+textarea,
+select{
+    font: inherit;
+};
+
+p,h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    overflow-wrap: break-word;
+};
+
+body,
+html{height: 100%;}
+
+body{
+    display: flex;
+justify-content: center;
+align-items: center;
+width: 100%;
+background-image: url("data:image/svg+xml,<svg id='patternId' width='100%' height='100%' xmlns='http://www.w3.org/2000/svg'><defs><pattern id='a' patternUnits='userSpaceOnUse' width='20' height='20' patternTransform='scale(1) rotate(0)'><rect x='0' y='0' width='100%' height='100%' fill='hsla(210, 40%, 96%, 1)'/><path d='M 10,-2.55e-7 V 20 Z M -1.1677362e-8,10 H 20 Z'  stroke-width='1' stroke='hsla(215, 20%, 65%, 1)' fill='none'/></pattern></defs><rect width='800%' height='800%' transform='translate(0,0)' fill='url(%23a)'/></svg>");}
+
+/*********************F*************************************************/
+/* #app{
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 32px;
+    box-shadow:0 20px  ;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: min(100%,500px);
+} */ 
+
+
+:root{
+    font-family: system-ui, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+ 
+    color: #000000;
+    background-color: #e2e8f0;
+}
+ 
+*,
+*::before,
+*::after {
+    margin: 0;
+}
+ 
+img,
+picture,
+video,
+svg {
+    display: block;
+    max-width: 100%;
+}
+ 
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+ 
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+ 
+body,
+html {
+    height: 100%;
+}
+ 
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-image: url("data:image/svg+xml,<svg id='patternId' width='100%' height='100%' xmlns='http://www.w3.org/2000/svg'><defs><pattern id='a' patternUnits='userSpaceOnUse' width='20' height='20' patternTransform='scale(1) rotate(0)'><rect x='0' y='0' width='100%' height='100%' fill='hsla(210, 40%, 96%, 1)'/><path d='M 10,-2.55e-7 V 20 Z M -1.1677362e-8,10 H 20 Z'  stroke-width='1' stroke='hsla(215, 20%, 65%, 1)' fill='none'/></pattern></defs><rect width='800%' height='800%' transform='translate(0,0)' fill='url(%23a)'/></svg>");
+}
+ 
+/***********************Fin styles généraux*****************************/
+ 
+#app{
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 32px;
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1),
+        0 8px 10px -6px rgb(0 0 0 / 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: min(100%, 500px);
+}
+
+
+#js {
+    text-transform: uppercase;
+    background: yellow;
+    display: inline-block;
+    padding-left: 6px;
+    margin-left: -6px;
+    padding-right: 6px;
+    margin-right: -6px;
+}
+ 
+button {
+    display: inline-block;
+    outline: none;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 16px;
+    padding: 2px 16px;
+    height: 38px;
+    min-width: 96px;
+    min-height: 38px;
+    border: none;
+    color: #fff;
+    background-color: rgb(88, 101, 242);
+    transition: background-color 0.17s ease, color 0.17s ease;
+    /* cursor:not-allowed; */
+}
+ 
+button:hover {
+    background-color: rgb(71, 82, 196);
+}
+#radio{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgb(216, 210, 210);
+    padding: 20px 12px;
+    margin: 20px 0;
+    border-radius:  10px;
+}
+ 
+#radio:hover{
+ border-color: rgb(53, 84, 150);
+ box-shadow: 0 0 3px rgb(87, 185, 152);
+}
+ 
+#radio input{
+    display: block;
+    
+}
+#next{
+}
+p{
+    color: #3d3c3c;
+    margin-top: 20px;
+    font-weight: 600;
+    letter-spacing: px;
+}
+ 
